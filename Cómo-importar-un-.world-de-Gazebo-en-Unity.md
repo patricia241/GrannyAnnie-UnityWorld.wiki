@@ -14,3 +14,5 @@ python3 parser.py ../worlds/GrannyAnnie.world
 El resultado:  
 
 ![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/parser_output.gif?raw=true)
+
+Como vemos crea una carpeta ´/models´ en ´WorldParser´ con el nombre de modelo como nombre de fichero **sdf**.
