@@ -13,3 +13,4 @@ python3 parser.py ../worlds/GrannyAnnie.world
 ~~~
 El resultado:  
 
+![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/parser-result.gif?raw=true)
