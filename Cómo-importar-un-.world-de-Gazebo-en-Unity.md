@@ -42,3 +42,7 @@ rosrun pysdf sdf2urdf.py GrannyAnnie-UnityWorld/WorldParser/models/barra.sdf Gra
 
 El principal inconveniente encontrado es que no me ha añadido el material del objeto, tras añadirlo a mano lo he importado a Unity y este ha sido el resultado:  
 
+![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/barra_model.png?raw=true)
+
+La carpeta **/textures** me la he descargado de [gazebo_classic](https://github.com/gazebosim/gazebo-classic/tree/gazebo11/media/materials/textures).  
+Voy a ver como puedo hacer para que el comando me introduzca los materiales y además averiguar si puedo automatizar el importar los urdf a Unity y setearle la posición ya que se importan en el (0, 0, 0).
