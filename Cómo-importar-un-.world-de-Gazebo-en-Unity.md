@@ -16,3 +16,11 @@ El resultado:
 ![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/parser_output.gif?raw=true)
 
 Como vemos crea una carpeta ´/models´ en ´WorldParser´ con el nombre de modelo como nombre de fichero **sdf**.
+
+# Paso 2: Pasar los sdf a urdf
+
+En este paso el principal inconveniente encontrado ha sido que no he encontrado ningún proyecto que convierta un sdf a urdf actualizado. He encontrado:  
+- [sdf2urdf](https://github.com/theg4sh/sdf2urdf) -> Depende de python-dotenv y este da varios errores de que no puede parsear las líneas donde aparece **<link>** entre otras etiquetas. En definitiva no me ha funcionado.
+- [pysdf](https://github.com/andreasBihlmaier/pysdf) -> Solo disponible para ROS1  
+
+Debido a que hay vídeos que afirman que el segundo proyecto funcionaba en su época, he decidido instalarme una VM con Ubuntu 20.04 Fossa e instalarme ROS Noetic para poder compilar y probar pysdf.
