@@ -24,3 +24,15 @@ En este paso el principal inconveniente encontrado ha sido que no he encontrado 
 - [pysdf](https://github.com/andreasBihlmaier/pysdf) -> Solo disponible para ROS1  
 
 Debido a que hay vídeos que afirman que el segundo proyecto funcionaba en su época, he decidido instalarme una VM con Ubuntu 20.04 Fossa e instalarme ROS Noetic para poder compilar y probar pysdf.
+
+- ISO instalada: [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
+- Guía de instalación de ROS Noetic: [http://wiki.ros.org/noetic/Installation/Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu)
+
+Una vez tenemos preparado el entorno creamos el workspace:  
+1. `mkdir -p catkin_ws/src`
+2. `cd catkin_ws/src`
+3. `git clone https://github.com/andreasBihlmaier/pysdf.git`
+4. `cd .. && catkin_make`
+5. Escribimos en el fichero ~/.bashrc: `source ~/catkin_ws/devel/setup.bash`
+
+Ya tenemos el paquete pysdf, para usarlo:  
