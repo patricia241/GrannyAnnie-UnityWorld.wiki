@@ -40,3 +40,5 @@ Ya tenemos el paquete pysdf, para usarlo:
 rosrun pysdf sdf2urdf.py GrannyAnnie-UnityWorld/WorldParser/models/barra.sdf GrannyAnnie-UnityWorld/WorldParser/models/urdf/barra.urdf
 ~~~
 
+El principal inconveniente encontrado es que no me ha añadido el material del objeto, tras añadirlo a mano lo he importado a Unity y este ha sido el resultado:  
+
