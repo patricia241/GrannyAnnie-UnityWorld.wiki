@@ -36,3 +36,7 @@ Una vez tenemos preparado el entorno creamos el workspace:
 5. Escribimos en el fichero ~/.bashrc: `source ~/catkin_ws/devel/setup.bash`
 
 Ya tenemos el paquete pysdf, para usarlo:  
+~~~
+rosrun pysdf sdf2urdf.py GrannyAnnie-UnityWorld/WorldParser/models/barra.sdf GrannyAnnie-UnityWorld/WorldParser/models/urdf/barra.urdf
+~~~
+
