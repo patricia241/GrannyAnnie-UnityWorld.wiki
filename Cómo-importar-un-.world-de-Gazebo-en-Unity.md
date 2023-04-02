@@ -45,4 +45,4 @@ El principal inconveniente encontrado es que no me ha añadido el material del o
 ![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/barra_model.png?raw=true)
 
 La carpeta **/textures** me la he descargado de [gazebo_classic](https://github.com/gazebosim/gazebo-classic/tree/gazebo11/media/materials/textures).  
-Voy a ver como puedo hacer para que el comando me introduzca los materiales y además averiguar si puedo automatizar el importar los urdf a Unity y setearle la posición ya que se importan en el (0, 0, 0).
+Voy a ver como puedo hacer para que el comando me introduzca los materiales y además averiguar si puedo automatizar el importar los urdf a Unity.
