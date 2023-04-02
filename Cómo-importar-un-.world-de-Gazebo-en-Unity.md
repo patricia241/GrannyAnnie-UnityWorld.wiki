@@ -23,7 +23,7 @@ En este paso el principal inconveniente encontrado ha sido que no he encontrado 
 - [sdf2urdf](https://github.com/theg4sh/sdf2urdf) -> Depende de python-dotenv y este da varios errores de que no puede parsear las líneas donde aparece **<link>** entre otras etiquetas. En definitiva no me ha funcionado.
 - [pysdf](https://github.com/andreasBihlmaier/pysdf) -> Solo disponible para ROS1  
 
-Debido a que hay  que afirman que el segundo proyecto funcionaba en su época, he decidido instalarme una VM con Ubuntu 20.04 Fossa e instalarme ROS Noetic para poder compilar y probar pysdf.
+Debido a que hay  [vídeos](https://www.youtube.com/watch?v=8g5nMxhi_Pw&ab_channel=TheConstruct) que afirman que el segundo proyecto funcionaba en su época, he decidido instalarme una VM con Ubuntu 20.04 Fossa e instalarme ROS Noetic para poder compilar y probar pysdf.
 
 - ISO instalada: [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
 - Guía de instalación de ROS Noetic: [http://wiki.ros.org/noetic/Installation/Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu)
