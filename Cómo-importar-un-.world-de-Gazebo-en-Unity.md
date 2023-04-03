@@ -66,3 +66,4 @@ Una vez hecho este cambio he ido haciendo click_dcho -> Import Robot from Select
 También, he tenido un problema concreto con el modelo **RoCKIn@Home**, el importador no era capaz de importarlo ya que tenía muchos links y ningún joint, he tenido que añadirle los joint.  
 Aquí dejo el resultado del mundo Gazebo vs Unity:  
 
+![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/GrannyAnnie.png?raw=true)
