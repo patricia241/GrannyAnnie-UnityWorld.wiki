@@ -1,4 +1,5 @@
 - Pasar el proyecto [pysdf](https://github.com/andreasBihlmaier/pysdf) a ROS2
 - Automatizar de alguna manera la adición de materiales a los URDF generados
 - Automatizar el cambio de coordenadas
-- Automatizar la llamada al URDF Importer para cuando el mundo tenga mucho modelos
+- Checkear de manera automática el número de links que contiene el urdf, en caso de tener más de uno y no tener **joint**, añadírselos
+- Automatizar la llamada al URDF Importer para cuando el mundo tenga muchos modelos
