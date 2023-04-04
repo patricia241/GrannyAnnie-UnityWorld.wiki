@@ -66,4 +66,21 @@ Una vez hecho este cambio he ido haciendo click_dcho -> Import Robot from Select
 También, he tenido un problema concreto con el modelo **RoCKIn@Home**, el importador no era capaz de importarlo ya que tenía muchos links y ningún joint, he tenido que añadirle los joint.  
 Aquí dejo el resultado del mundo Gazebo vs Unity:  
 
-![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/GrannyAnnie.png?raw=true)
+![](https://github.com/patricia241/GrannyAnnie-UnityWorld/blob/main/wiki-images/GrannyAnnie.png?raw=true)  
+
+# Paso 4: Arreglar los componentes físicos de cada objeto del mundo  
+
+El paquete URDF-Importer está pensado para importar robots móviles, por ello cada link tiene un componente ArticulationBody que es quien emula la física del cuarpo en el mundo. Todos los componentes importados tenían un ArticulationBody pero son objetos que a menos que sean empujados no se van a mover, por tanto, he eliminado los ArticulationBody y he añadido en su lugar RigidBody seteando la correspondiente masa y cómo Drag y AngularDrag he seteado valores entre 0.05 y 0.5. Conceptos aprendidos:  
+
+### DIFERENCIAS ENTRE RIGIDBODY Y ARTICULATIONBODY
+| RigidBody | ArticulationBody |
+|------------|-----------|
+| Utilizan la física clásica (Newtoniana) para simular el movimiento |  Utilizan la física articulada para simular movimientos más complejos, como los de robots. |
+| Más adecuados para objetos más simples, como una pelota o un cubo, y ofrecen una simulación más clásica de la física. | Más adecuados para objetos con un alto nivel de articulación, como robots y otras estructuras articuladas |
+
+### Propiedades de Drag y AngularDrag de un RigidBody  
+Controlan cómo el objeto se ralentiza cuando se mueve a través del aire o del líquido.  
+- Drag: propiedad que afecta a la velocidad lineal del objeto. Es la fuerza de fricción que se opone al movimiento del objeto a través del aire o del líquido en el que está sumergido. Un valor alto de drag hará que el objeto se ralentice más rápidamente, mientras que un valor bajo hará que el objeto se mueva más libremente.  
+- AngularDrag: afecta a la velocidad de rotación del objeto. Es la fuerza de fricción que se opone al movimiento de rotación del objeto. Un valor alto de angular drag hará que el objeto se ralentice más rápidamente en su rotación, mientras que un valor bajo permitirá una rotación más libre.  
+
+Con esto he arreglado que al dar al play lo objetos cayeran, chocaran y volaran por el mundo sin haberlos tocado. 
