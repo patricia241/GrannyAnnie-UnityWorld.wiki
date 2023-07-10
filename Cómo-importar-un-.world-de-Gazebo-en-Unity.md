@@ -51,16 +51,10 @@ Como Gazebo obtiene los materiales del script gazebo.material no he sabido como 
 # Paso 3: Importar los urdf generados a Unity  
 
 Dentro de Assets me creo una carpeta URDF donde copio todos los urdf y la carpeta textures. Al importar el primero me he dado cuenta de que las coordenadas estaban mal, y es que:
-- En Gazebo, el sistema de coordenadas es el de la mano derecha. La dirección x apunta hacia adelante, la dirección y apunta hacia la izquierda y la dirección z apunta hacia arriba.
-- En Unity, el sistema de coordenadas también es el de la mano derecha. Sin embargo, la dirección x apunta hacia la derecha, la dirección y apunta hacia arriba y la dirección z apunta hacia adelante.  
+- En Gazebo, el sistema de coordenadas es el de la mano derecha. La dirección x apunta hacia adelante, la dirección y apunta hacia la derecha y la dirección z apunta hacia arriba.
+- En Unity, la dirección x apunta hacia adelante, la dirección y apunta hacia arriba y la dirección z apunta hacia la derecha.  
 
-Por tanto, he tenido que realizar la siguiente conversión en todas las etiquetas **<origin>** de cada urdf:  
-
-~~~
-Unity_x = -Gazebo_x
-Unity_y = -Gazebo_y
-Unity_z = Gazebo_z
-~~~  
+Por tanto, he tenido que realizar una rotación de 90º en X e inversión del eje Z en todas las etiquetas **<origin>** de cada urdf. 
 
 Una vez hecho este cambio he ido haciendo click_dcho -> Import Robot from Selected URDF file, con Axis Type: Y Axis y Mesh Descomposer: Unity.  
 También, he tenido un problema concreto con el modelo **RoCKIn@Home**, el importador no era capaz de importarlo ya que tenía muchos links y ningún joint, he tenido que añadirle los joint.  
